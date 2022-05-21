@@ -8,4 +8,4 @@ If you choose to buy an item then there will nothing happen for about 0.25 secon
 
 This is also locked behind a permission: `buy_offer`. Server operators can give permissions to players!
 
-[Home](https://github.com/DerEchtePilz/EconomyPlugin/wiki)
+[Home](https://github.com/DerEchtePilz/EconomyPlugin/wiki) [Selling items](https://github.com/DerEchtePilz/EconomyPlugin/wiki/Selling-items)
