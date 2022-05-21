@@ -1,4 +1,3 @@
-# Buying items
 To buy items you have to execute the command `/buy` first!
 
 If offers can be found a menu will be openend where you will first see all the player offers but you can jump to special offers (if available) by clicking the nether star in the menu in the last row.
