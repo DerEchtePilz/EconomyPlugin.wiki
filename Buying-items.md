@@ -7,4 +7,5 @@ The items themselves will not have a special text on them and the price will not
 If you choose to buy an item then there will nothing happen for about 0.25 seconds. This is to check if other players also want to buy that same item. If that is the case the buying process will be ended and all the players that wanted to buy that item will get a message displaying that there were multiple interested customers.
 
 This is also locked behind a permission: `buy_offer`. Server operators can give permissions to players!
+
 [Home](https://github.com/DerEchtePilz/EconomyPlugin/wiki)
