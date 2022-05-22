@@ -11,4 +11,6 @@ So, in general, setting up an offer could look something like this:
 
 This would create an offer for one cobblestone at the cost of 500 coins!
 
+You also need a permission for this: create_offer
+
 [Home](https://github.com/DerEchtePilz/EconomyPlugin/wiki) [Buying items](https://github.com/DerEchtePilz/EconomyPlugin/wiki/Buying-items)
