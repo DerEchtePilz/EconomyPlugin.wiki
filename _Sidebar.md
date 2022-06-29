@@ -1,5 +1,5 @@
 ## Introduction
-- [[Home]]
+- #### [[Home]]
 
 ## Manage offers
-- [[Selling items to other players]]
+- #### [[Selling items to other players]]
