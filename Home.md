@@ -3,7 +3,7 @@ This wiki gives an introduction on how to use the EconomyPlugin and provides an 
 
 ## Features
 - [Being able to sell items](https://github.com/DerEchtePilz/EconomyPlugin/wiki/Selling-items-to-other-players)
-- Being able to cancel an offer
+- [Being able to cancel an offer](https://github.com/DerEchtePilz/EconomyPlugin/wiki/Cancelling-offers)
 - Being able to buy items
 - Being able to give coins
 - Being able to take coins
