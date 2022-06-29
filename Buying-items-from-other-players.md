@@ -11,4 +11,4 @@ Items themselves do not display the price and seller.
 However, you can view item prices by right-clicking an offer. This will send a message containing seller, price and amount!
 
 ## Permission
-This command requires the permission `/buy`
+This command requires the permission `buy_offer`
