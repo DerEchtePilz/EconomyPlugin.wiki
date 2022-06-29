@@ -1,9 +1,5 @@
-### Introduction
-<ul>
-  <li><a href="https://github.com/DerEchtePilz/EconomyPlugin/wiki">Home</a></li>
-</ul>
+## Introduction
+- [[Home]]
 
-### Manage offers
-<ul>
-  <li><a href="">Selling items<a/></li>
-</ul>
+## Manage offers
+- [[Selling items to other players]]
