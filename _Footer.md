@@ -1,1 +1,0 @@
-This is the EconomyPlugin wiki! Read about features here!
